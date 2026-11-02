@@ -1,0 +1,17 @@
+Title                  : Search of all datasets
+Prefix                 : bpa_bb754bf9_20261030T0550
+Timestamp              : 2026-10-30T05:50:33.654581+0000
+User Page              : https://data.bioplatforms.com/user/ianbrennan
+Query                  : Antechinomys
+QueryURL               : https://data.bioplatforms.com/dataset/?ext_search_by=&ext_search_by=&q=Antechinomys&q=Antechinomys&organization=bpa-omg&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&sort=score+desc%2C+metadata_modified+desc&ext_bbox=&ext_bbox=&ext_search_by=&q=Antechinomys&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&ext_bbox=
+Download URL           : https://data.bioplatforms.com/bulk/dataset/file_list?ext_search_by=&ext_search_by=&q=Antechinomys&q=Antechinomys&organization=bpa-omg&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&sort=score+desc%2C+metadata_modified+desc&ext_bbox=&ext_bbox=&ext_search_by=&q=Antechinomys&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&ext_bbox=
+URL Count              : 35
+MD5 Sum Count          : 35
+URL Count Optional     : 0
+MD5 Sum Count Optional : 0
+Organization Count     : 1
+Package Count          : 5
+Resource Count         : 35
+Shared Files           : 0
+Total Space            : 1.72 GiB
+Total Bytes            : 1850637482

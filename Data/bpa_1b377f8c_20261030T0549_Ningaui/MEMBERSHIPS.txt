@@ -1,0 +1,16 @@
+Membership information for https://data.bioplatforms.com/user/ianbrennan 
+For the BioPlatforms Australia Data Portal, you are a member of the 
+following organisations:
+    Australian Amphibian and Reptile Genomics
+    Australian Amphibian and Reptile Genomics Project Members
+    BioCommons Access Threatened Species Bundle Members
+    Oz Mammals Genomics Initiative
+    Threatened Species Initiative
+    Threatened Species Project Members
+
+To access this data you are required to be a member of the
+following organisations:
+    Oz Mammals Genomics Initiative
+
+    - Request access to the above organisation(s) at
+          https://data.bioplatforms.com/member-request/new

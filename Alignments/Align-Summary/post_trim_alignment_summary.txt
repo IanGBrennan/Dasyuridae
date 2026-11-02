@@ -1,0 +1,74 @@
+General Summary
+Total taxa        : 153
+Total loci        : 2,119
+Total sites       : 2,461,739
+Total characters  : 318,876,403
+Missing data      : 0
+%Missing data     : 0.00%
+GC content        : 0.33
+AT content        : 0.38
+Characters        : 318,876,403
+Nucleotides       : 226,260,607
+
+Alignment Summary
+Min length        : 533 bp
+Max length        : 7,074 bp
+Mean length       : 1161.75 bp
+
+Taxon Summary
+Min taxa          : 32
+Max taxa          : 151
+Mean taxa         : 127.10
+
+Character Count
+A                 : 61,783,357
+C                 : 52,015,085
+G                 : 52,488,714
+T                 : 59,973,451
+N                 : 92,615,796
+
+Matrix Completeness
+100% taxa         : 0
+95% taxa          : 166
+90% taxa          : 762
+85% taxa          : 1,261
+80% taxa          : 1,609
+75% taxa          : 1,780
+70% taxa          : 1,897
+65% taxa          : 1,960
+60% taxa          : 2,001
+55% taxa          : 2,018
+50% taxa          : 2,040
+45% taxa          : 2,058
+40% taxa          : 2,074
+35% taxa          : 2,093
+30% taxa          : 2,107
+25% taxa          : 2,112
+20% taxa          : 2,119
+
+Conserved Sequences
+Conserved loci    : 0
+%Con. loci        : 0.00%
+Conserved sites   : 1,219,016
+%Con. sites       : 49.52%
+Min con. sites    : 35
+Max con. sites    : 5,479
+Mean con. sites   : 0.50
+
+Variable Sequences
+Var. loci         : 2,119
+%Var. loci        : 100.00%
+Var. sites        : 1,242,723
+%Var. sites       : 50.48%
+Min var. sites    : 129
+Max var. sites    : 2,224
+Mean var. sites   : 0.50
+
+Parsimony Informative
+Inf. loci         : 2,119
+%Inf. loci        : 100.00%
+Inf. sites        : 762,565
+%Inf. sites       : 30.98%
+Min inf. sites    : 46
+Max inf. sites    : 1,325
+Mean inf. sites   : 0.31

@@ -1,0 +1,487 @@
+IQ-TREE multicore version 2.2.2.6 COVID-edition for Mac OS X 64-bit built May 27 2023
+Developed by Bui Quang Minh, James Barbetti, Nguyen Lam Tung,
+Olga Chernomor, Heiko Schmidt, Dominik Schrempf, Michael Woodhams, Ly Trong Nhan.
+
+Host:    IanANU-2.local (SSE4.2, 16 GB RAM)
+Command: /Applications/iqtree-2.2.2.6-MacOSX/bin/iqtree2 -s Sminthopsis_concat.fasta -T AUTO -B 1000 -m GTR+I+F+R4
+Seed:    520146 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Nov  2 18:17:56 2026
+Kernel:  SSE2 - auto-detect threads (10 CPU cores detected)
+
+Reading alignment file Sminthopsis_concat.fasta ... Fasta format detected
+Reading fasta file: done in 5.07102 secs using 96.61% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 2.86412 secs using 113.8% CPU
+WARNING: 2758 sites contain only gaps or ambiguous characters.
+Alignment has 47 sequences with 2461772 columns, 917293 distinct patterns
+287475 parsimony-informative, 369393 singleton sites, 1804904 constant sites
+                                                   Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0795748 secs using 806.7% CPU
+   1  Antechinomys_laniger_AMS_M.38544.001_SAMEA7321019   35.74%    failed      0.00%
+   2  Antechinomys_laniger_ANWC_M24613_SAMEA7321331       30.00%    failed      0.00%
+   3  Antechinomys_laniger_SAMA_M18141_SAMEA7321308       39.62%    failed      0.00%
+   4  Ningaui_ridei_MAGNT_U2847_SAMEA7321287              31.38%    failed      0.00%
+   5  Ningaui_ridei_WAM_M60991_SAMEA7321363               33.18%    failed      0.00%
+   6  Ningaui_timealeyi_WAM_M29242_SAMEA7321328           32.64%    failed      0.00%
+   7  Ningaui_timealeyi_WAM_M29416                        79.81%    failed      0.00%
+   8  Ningaui_timealeyi_WAM_M49522                        85.49%    failed      0.00%
+   9  Ningaui_yvonneae_SAMA_M24434_SAMEA7321297           38.85%    failed      0.42%
+  10  Planigale_gilesi_AMS_M.35395.001                    13.03%    failed      0.00%
+  11  Pseudantechinus_ningbing_WAM_M21989_SAMEA7321294    33.63%    failed      0.00%
+  12  Sminthopsis_aitkeni_SAMA_M16158                     13.16%    failed      0.00%
+  13  Sminthopsis_aitkeni_SAMA_M21468_SAMEA7321335        29.39%    failed      0.00%
+  14  Sminthopsis_archeri_QM_JM15794                      35.57%    failed      0.00%
+  15  Sminthopsis_butleri_MAGNT_U5607                     94.08%    failed      0.00%
+  16  Sminthopsis_crassicaudata_AMS_M.34543.001           33.32%    failed      0.00%
+  17  Sminthopsis_crassicaudata_AMS_M.35366.001           51.65%    failed      0.00%
+  18  Sminthopsis_crassicaudata_NMV_C30863                54.92%    failed      0.00%
+  19  Sminthopsis_crassicaudata_WAM_M47055_SAMEA7321330   29.59%    failed      0.00%
+  20  Sminthopsis_dolichura_SAMA_M23018_SAMEA7321340      36.95%    failed      0.00%
+  21  Sminthopsis_dolichura_SAM_M11323                    10.52%    failed      0.00%
+  22  Sminthopsis_douglasi_AMS_M.40307                    95.23%    failed      0.00%
+  23  Sminthopsis_fuliginosus_WAM_M60828                  10.19%    failed      0.00%
+  24  Sminthopsis_gilberti_WAM_M40544_SAMEA7321333        42.16%    failed      0.00%
+  25  Sminthopsis_granulipes_WAM_M20088_SAMEA7321293      36.10%    failed      0.00%
+  26  Sminthopsis_griseoventer_ANWC_M29313                49.76%    failed      0.00%
+  27  Sminthopsis_griseoventer_SAMA_M22447_SAMEA7321338   43.91%    failed      0.00%
+  28  Sminthopsis_leucopus_ABTC01072                      12.79%    failed      0.00%
+  29  Sminthopsis_leucopus_ABTC01073                      46.66%    failed      0.00%
+  30  Sminthopsis_leucopus_ABTC07811_SAMEA7321296         28.66%    failed      0.00%
+  31  Sminthopsis_leucopus_NMV_C26650                     80.69%    failed      0.00%
+  32  Sminthopsis_longicaudata_WAM_M24531_SAMEA7321000    31.91%    failed      0.00%
+  33  Sminthopsis_macroura_ABTC18278                      14.65%    failed      0.01%
+  34  Sminthopsis_macroura_AMS_M.33979_SAMEA7321256       12.96%    failed      0.00%
+  35  Sminthopsis_macroura_MAGNT_U1318                    11.92%    failed      0.00%
+  36  Sminthopsis_macroura_MAGNT_U688                     28.40%    failed      0.00%
+  37  Sminthopsis_macroura_WAM_M28159                     20.16%    failed      0.00%
+  38  Sminthopsis_murina_SAMA_M16715_SAMEA7321306         33.33%    failed      0.00%
+  39  Sminthopsis_ooldea_ABTC140876_SAMEA7320984          24.89%    failed      0.00%
+  40  Sminthopsis_psammophila_SAMA_M14230.1               11.18%    failed      0.00%
+  41  Sminthopsis_virginiae_ABTC51488                     12.43%    failed      0.00%
+  42  Sminthopsis_virginiae_AMS_M.37811.001               69.26%    failed      0.00%
+  43  Sminthopsis_virginiae_ANWC_M16295                   56.55%    failed      0.00%
+  44  Sminthopsis_virginiae_MAGNT_U4325_SAMEA7321305      45.21%    failed      0.00%
+  45  Sminthopsis_virginiae_QM_JM18722                     8.02%    failed      0.00%
+  46  Sminthopsis_virginiae_WAM_M52678                    19.42%    failed      0.00%
+  47  Sminthopsis_youngsoni_SAMA_M20124_SAMEA7321310      30.42%    failed      0.00%
+WARNING: 9 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                                               36.58%  47 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: minimal branch length is reduced to 0.000000040621 for long alignment
+Checking for duplicate sequences: done in 0.325296 secs using 464.9% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 1.736 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 520146)...
+
+NOTE: 9090 MB RAM (8 GB) is required!
+Measuring multi-threading efficiency up to 10 CPU cores
+2 trees examined
+Threads: 1 / Time: 36.873 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -12606780
+Threads: 2 / Time: 26.955 sec / Speedup: 1.368 / Efficiency: 68% / LogL: -12606780
+Threads: 3 / Time: 20.186 sec / Speedup: 1.827 / Efficiency: 61% / LogL: -12606780
+Threads: 4 / Time: 17.328 sec / Speedup: 2.128 / Efficiency: 53% / LogL: -12606780
+Threads: 5 / Time: 10.106 sec / Speedup: 3.649 / Efficiency: 73% / LogL: -12606780
+Threads: 6 / Time: 16.677 sec / Speedup: 2.211 / Efficiency: 37% / LogL: -12606780
+Determining AUTO threadcount: done in 129.846 secs using 189.1% CPU
+BEST NUMBER OF THREADS: 5
+
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -10615573.544
+2. Current log-likelihood: -10166109.318
+3. Current log-likelihood: -10147868.431
+4. Current log-likelihood: -10140079.398
+5. Current log-likelihood: -10136316.311
+6. Current log-likelihood: -10134090.965
+7. Current log-likelihood: -10132725.188
+8. Current log-likelihood: -10131905.595
+9. Current log-likelihood: -10131394.611
+10. Current log-likelihood: -10131038.545
+11. Current log-likelihood: -10130759.018
+12. Current log-likelihood: -10130521.517
+13. Current log-likelihood: -10130311.281
+14. Current log-likelihood: -10130122.000
+15. Current log-likelihood: -10129949.996
+16. Current log-likelihood: -10129793.152
+17. Current log-likelihood: -10129649.178
+18. Current log-likelihood: -10129516.800
+19. Current log-likelihood: -10129394.784
+20. Current log-likelihood: -10129283.472
+21. Current log-likelihood: -10129179.638
+22. Current log-likelihood: -10129085.104
+23. Current log-likelihood: -10128998.299
+24. Current log-likelihood: -10128917.725
+25. Current log-likelihood: -10128844.216
+26. Current log-likelihood: -10128777.063
+27. Current log-likelihood: -10128716.385
+28. Current log-likelihood: -10128661.640
+29. Current log-likelihood: -10128612.448
+30. Current log-likelihood: -10128568.531
+31. Current log-likelihood: -10128529.618
+32. Current log-likelihood: -10128495.393
+33. Current log-likelihood: -10128465.006
+34. Current log-likelihood: -10128438.180
+35. Current log-likelihood: -10128414.676
+36. Current log-likelihood: -10128393.828
+37. Current log-likelihood: -10128375.661
+38. Current log-likelihood: -10128360.517
+39. Current log-likelihood: -10128347.257
+40. Current log-likelihood: -10128335.546
+41. Current log-likelihood: -10128325.178
+42. Current log-likelihood: -10128316.135
+43. Current log-likelihood: -10128308.241
+44. Current log-likelihood: -10128300.913
+45. Current log-likelihood: -10128294.567
+46. Current log-likelihood: -10128288.791
+47. Current log-likelihood: -10128283.482
+48. Current log-likelihood: -10128278.797
+49. Current log-likelihood: -10128274.617
+50. Current log-likelihood: -10128270.356
+51. Current log-likelihood: -10128266.549
+52. Current log-likelihood: -10128262.980
+53. Current log-likelihood: -10128259.516
+54. Current log-likelihood: -10128256.180
+55. Current log-likelihood: -10128252.929
+56. Current log-likelihood: -10128249.762
+57. Current log-likelihood: -10128247.012
+58. Current log-likelihood: -10128244.136
+59. Current log-likelihood: -10128241.313
+60. Current log-likelihood: -10128238.575
+61. Current log-likelihood: -10128235.736
+62. Current log-likelihood: -10128233.333
+63. Current log-likelihood: -10128230.874
+64. Current log-likelihood: -10128228.256
+65. Current log-likelihood: -10128225.878
+66. Current log-likelihood: -10128223.401
+67. Current log-likelihood: -10128220.990
+68. Current log-likelihood: -10128218.763
+69. Current log-likelihood: -10128216.453
+70. Current log-likelihood: -10128214.329
+71. Current log-likelihood: -10128212.030
+72. Current log-likelihood: -10128210.011
+73. Current log-likelihood: -10128207.878
+74. Current log-likelihood: -10128206.021
+75. Current log-likelihood: -10128204.053
+76. Current log-likelihood: -10128202.160
+77. Current log-likelihood: -10128200.435
+78. Current log-likelihood: -10128198.735
+79. Current log-likelihood: -10128197.072
+80. Current log-likelihood: -10128195.369
+81. Current log-likelihood: -10128193.714
+82. Current log-likelihood: -10128191.784
+83. Current log-likelihood: -10128189.946
+84. Current log-likelihood: -10128188.178
+85. Current log-likelihood: -10128186.470
+86. Current log-likelihood: -10128184.975
+87. Current log-likelihood: -10128183.440
+88. Current log-likelihood: -10128181.969
+89. Current log-likelihood: -10128180.582
+90. Current log-likelihood: -10128179.882
+91. Current log-likelihood: -10128178.812
+92. Current log-likelihood: -10128177.750
+93. Current log-likelihood: -10128176.696
+94. Current log-likelihood: -10128175.241
+95. Current log-likelihood: -10128174.400
+96. Current log-likelihood: -10128173.444
+97. Current log-likelihood: -10128172.488
+98. Current log-likelihood: -10128171.539
+99. Current log-likelihood: -10128170.863
+Optimal log-likelihood: -10128170.863
+Rate parameters:  A-C: 0.93469  A-G: 3.28689  A-T: 1.07714  C-G: 0.85826  C-T: 3.53400  G-T: 1.00000
+Base frequencies:  A: 0.271  C: 0.232  G: 0.234  T: 0.263
+Proportion of invariable sites: 0.424
+Site proportion and rates:  (0.237,0.676) (0.230,0.926) (0.095,4.120) (0.015,16.278)
+Parameters optimization took 99 rounds (3154.520 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.426062 secs using 492.4% CPU
+Computing ML distances took 0.741844 sec (of wall-clock time) 3.111067 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000296831 secs using 467.6% CPU
+Constructing RapidNJ tree: done in 0.00102282 secs using 571.7% CPU
+Computing RapidNJ tree took 0.001380 sec (of wall-clock time) 0.007759 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -10189727.450
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 225.074 second
+Computing log-likelihood of 98 initial trees ... 367.975 seconds
+Current best score: -10128170.863
+
+Do NNI search on 20 best initial trees
+Optimizing NNI: done in 268.097 secs using 114.7% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -10127081.579
+Optimizing NNI: done in 269.914 secs using 133.8% CPU
+Optimizing NNI: done in 303.79 secs using 121% CPU
+Optimizing NNI: done in 186.563 secs using 183.4% CPU
+Optimizing NNI: done in 191.481 secs using 168.9% CPU
+Optimizing NNI: done in 276.771 secs using 139.5% CPU
+Optimizing NNI: done in 173.22 secs using 188.5% CPU
+Optimizing NNI: done in 297.914 secs using 134.4% CPU
+Optimizing NNI: done in 221.168 secs using 167.5% CPU
+Optimizing NNI: done in 323.852 secs using 129.8% CPU
+Iteration 10 / LogL: -10127201.510 / Time: 2h:9m:20s
+Optimizing NNI: done in 182.898 secs using 187.6% CPU
+Optimizing NNI: done in 288.311 secs using 132.7% CPU
+Optimizing NNI: done in 304.795 secs using 152.6% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 13: -10127031.930
+Optimizing NNI: done in 378.703 secs using 116% CPU
+Optimizing NNI: done in 366.952 secs using 118.4% CPU
+Optimizing NNI: done in 273.967 secs using 140.3% CPU
+Optimizing NNI: done in 265.136 secs using 142.5% CPU
+Optimizing NNI: done in 212.023 secs using 153.4% CPU
+Optimizing NNI: done in 269.979 secs using 139.5% CPU
+Optimizing NNI: done in 329.089 secs using 130.5% CPU
+Iteration 20 / LogL: -10138466.329 / Time: 3h:2m:56s
+Finish initializing candidate tree set (10)
+Current best tree score: -10127031.930 / CPU time: 7597.037
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Optimizing NNI: done in 42.8916 secs using 452.8% CPU
+Optimizing NNI: done in 65.111 secs using 376% CPU
+Optimizing NNI: done in 44.2949 secs using 465% CPU
+Optimizing NNI: done in 38.7851 secs using 426.2% CPU
+Optimizing NNI: done in 66.5864 secs using 370.7% CPU
+Optimizing NNI: done in 50.1313 secs using 479.7% CPU
+Optimizing NNI: done in 60.0903 secs using 421.1% CPU
+Optimizing NNI: done in 65.6615 secs using 427.9% CPU
+Optimizing NNI: done in 51.2589 secs using 441.2% CPU
+Optimizing NNI: done in 82.5814 secs using 305.3% CPU
+Iteration 30 / LogL: -10127249.948 / Time: 3h:12m:44s (9h:11m:31s left)
+Optimizing NNI: done in 60.7514 secs using 394.9% CPU
+Optimizing NNI: done in 62.5826 secs using 429.5% CPU
+Optimizing NNI: done in 59.0857 secs using 464.2% CPU
+Optimizing NNI: done in 63.1152 secs using 413% CPU
+Optimizing NNI: done in 39.9176 secs using 477.6% CPU
+Optimizing NNI: done in 57.4682 secs using 408.3% CPU
+Optimizing NNI: done in 47.0615 secs using 449.5% CPU
+Optimizing NNI: done in 82.7096 secs using 387% CPU
+Optimizing NNI: done in 47.0973 secs using 460.8% CPU
+Optimizing NNI: done in 49.925 secs using 449.4% CPU
+Iteration 40 / LogL: -10127466.429 / Time: 3h:22m:32s (6h:19m:3s left)
+Optimizing NNI: done in 53.4444 secs using 421% CPU
+Optimizing NNI: done in 64.0487 secs using 449.5% CPU
+Optimizing NNI: done in 49.0139 secs using 409.3% CPU
+Optimizing NNI: done in 62.0438 secs using 475.9% CPU
+Optimizing NNI: done in 53.1677 secs using 421.5% CPU
+Optimizing NNI: done in 55.8849 secs using 416.6% CPU
+Optimizing NNI: done in 80.2739 secs using 355% CPU
+Optimizing NNI: done in 59.3999 secs using 397.2% CPU
+Optimizing NNI: done in 64.6077 secs using 424.8% CPU
+Optimizing NNI: done in 40.4606 secs using 476% CPU
+Iteration 50 / LogL: -10127573.448 / Time: 3h:32m:33s (4h:33m:14s left)
+Log-likelihood cutoff on original alignment: -10127283.986
+Optimizing NNI: done in 33.0004 secs using 449.2% CPU
+Optimizing NNI: done in 62.233 secs using 403.7% CPU
+Optimizing NNI: done in 57.635 secs using 402.1% CPU
+Optimizing NNI: done in 48.6517 secs using 410.5% CPU
+Optimizing NNI: done in 53.0487 secs using 411.5% CPU
+Optimizing NNI: done in 82.5676 secs using 384.6% CPU
+Optimizing NNI: done in 39.2677 secs using 450.6% CPU
+Optimizing NNI: done in 76.1984 secs using 313.2% CPU
+Optimizing NNI: done in 56.5073 secs using 337.3% CPU
+Optimizing NNI: done in 68.2176 secs using 351.1% CPU
+Iteration 60 / LogL: -10127212.467 / Time: 3h:42m:58s (3h:20m:15s left)
+Optimizing NNI: done in 77.2461 secs using 367.2% CPU
+Optimizing NNI: done in 65.0603 secs using 396.3% CPU
+Optimizing NNI: done in 56.1287 secs using 328.6% CPU
+Optimizing NNI: done in 76.9855 secs using 339.7% CPU
+Optimizing NNI: done in 70.8608 secs using 381.5% CPU
+Optimizing NNI: done in 58.147 secs using 379.4% CPU
+Optimizing NNI: done in 57.5168 secs using 389.3% CPU
+Optimizing NNI: done in 70.0163 secs using 345% CPU
+Optimizing NNI: done in 79.7763 secs using 392.3% CPU
+Optimizing NNI: done in 61.5202 secs using 387.3% CPU
+Iteration 70 / LogL: -10127186.357 / Time: 3h:54m:33s (2h:26m:9s left)
+Optimizing NNI: done in 65.7776 secs using 347.8% CPU
+Optimizing NNI: done in 61.2163 secs using 405.1% CPU
+Optimizing NNI: done in 90.1392 secs using 311.4% CPU
+Optimizing NNI: done in 77.041 secs using 348.6% CPU
+Optimizing NNI: done in 56.9812 secs using 359.1% CPU
+Optimizing NNI: done in 66.5952 secs using 372.4% CPU
+Optimizing NNI: done in 53.6098 secs using 437.8% CPU
+Optimizing NNI: done in 80.9863 secs using 352.8% CPU
+Optimizing NNI: done in 52.8463 secs using 423% CPU
+Optimizing NNI: done in 65.1414 secs using 380.7% CPU
+Iteration 80 / LogL: -10127347.852 / Time: 4h:6m:5s (1h:42m:46s left)
+Optimizing NNI: done in 60.8214 secs using 387.9% CPU
+Optimizing NNI: done in 79.647 secs using 394.1% CPU
+Optimizing NNI: done in 79.3576 secs using 348% CPU
+Optimizing NNI: done in 74.6241 secs using 355.8% CPU
+Optimizing NNI: done in 58.056 secs using 365.9% CPU
+Optimizing NNI: done in 51.3047 secs using 371.5% CPU
+Optimizing NNI: done in 54.4771 secs using 369.2% CPU
+Optimizing NNI: done in 73.4562 secs using 345.2% CPU
+Optimizing NNI: done in 79.3306 secs using 294.7% CPU
+Optimizing NNI: done in 44.7206 secs using 366.8% CPU
+Iteration 90 / LogL: -10127496.519 / Time: 4h:17m:22s (1h:6m:30s left)
+Optimizing NNI: done in 50.2576 secs using 370% CPU
+Optimizing NNI: done in 75.6105 secs using 316.1% CPU
+Optimizing NNI: done in 69.2527 secs using 340% CPU
+Optimizing NNI: done in 77.5258 secs using 342.4% CPU
+Optimizing NNI: done in 68.2712 secs using 375.7% CPU
+Optimizing NNI: done in 57.8299 secs using 374.8% CPU
+Optimizing NNI: done in 64.2539 secs using 339.4% CPU
+Optimizing NNI: done in 101.752 secs using 312.7% CPU
+Optimizing NNI: done in 50.5111 secs using 370.9% CPU
+Optimizing NNI: done in 80.7012 secs using 345.2% CPU
+Iteration 100 / LogL: -10127101.864 / Time: 4h:29m:22s (0h:35m:22s left)
+Log-likelihood cutoff on original alignment: -10127283.986
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.993
+Optimizing NNI: done in 38.474 secs using 419.1% CPU
+Optimizing NNI: done in 33.2062 secs using 475.3% CPU
+Optimizing NNI: done in 49.7791 secs using 451.2% CPU
+Optimizing NNI: done in 60.8797 secs using 359.1% CPU
+Optimizing NNI: done in 48.4171 secs using 424.8% CPU
+Optimizing NNI: done in 59.2454 secs using 362.4% CPU
+Optimizing NNI: done in 71.5305 secs using 432.3% CPU
+Optimizing NNI: done in 45.1565 secs using 466.3% CPU
+Optimizing NNI: done in 46.6013 secs using 407.2% CPU
+Optimizing NNI: done in 55.018 secs using 472.4% CPU
+Iteration 110 / LogL: -10142371.106 / Time: 4h:38m:10s (3h:49m:39s left)
+Optimizing NNI: done in 57.9262 secs using 450.6% CPU
+Optimizing NNI: done in 51.4398 secs using 382.8% CPU
+Optimizing NNI: done in 51.407 secs using 440.9% CPU
+Optimizing NNI: done in 67.8983 secs using 449.4% CPU
+TREE SEARCH COMPLETED AFTER 114 ITERATIONS / Time: 4h:42m:6s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -10127031.930
+2. Current log-likelihood: -10127031.849
+3. Current log-likelihood: -10127031.672
+4. Current log-likelihood: -10127031.513
+5. Current log-likelihood: -10127031.412
+6. Current log-likelihood: -10127031.250
+7. Current log-likelihood: -10127031.095
+8. Current log-likelihood: -10127030.997
+9. Current log-likelihood: -10127030.905
+10. Current log-likelihood: -10127030.752
+11. Current log-likelihood: -10127030.612
+12. Current log-likelihood: -10127030.522
+13. Current log-likelihood: -10127030.439
+14. Current log-likelihood: -10127030.295
+15. Current log-likelihood: -10127030.165
+16. Current log-likelihood: -10127030.083
+17. Current log-likelihood: -10127030.007
+18. Current log-likelihood: -10127029.871
+19. Current log-likelihood: -10127029.759
+20. Current log-likelihood: -10127029.679
+21. Current log-likelihood: -10127029.607
+22. Current log-likelihood: -10127029.542
+23. Current log-likelihood: -10127029.219
+24. Current log-likelihood: -10127029.137
+25. Current log-likelihood: -10127029.068
+26. Current log-likelihood: -10127029.005
+27. Current log-likelihood: -10127028.883
+28. Current log-likelihood: -10127028.787
+29. Current log-likelihood: -10127028.719
+30. Current log-likelihood: -10127028.658
+31. Current log-likelihood: -10127028.602
+32. Current log-likelihood: -10127028.301
+33. Current log-likelihood: -10127028.229
+34. Current log-likelihood: -10127028.168
+35. Current log-likelihood: -10127028.112
+36. Current log-likelihood: -10127028.061
+37. Current log-likelihood: -10127027.953
+38. Current log-likelihood: -10127027.872
+39. Current log-likelihood: -10127027.814
+40. Current log-likelihood: -10127027.762
+41. Current log-likelihood: -10127027.715
+42. Current log-likelihood: -10127027.617
+43. Current log-likelihood: -10127027.540
+44. Current log-likelihood: -10127027.487
+45. Current log-likelihood: -10127027.438
+46. Current log-likelihood: -10127027.394
+47. Current log-likelihood: -10127027.363
+48. Current log-likelihood: -10127027.084
+49. Current log-likelihood: -10127027.029
+50. Current log-likelihood: -10127026.992
+51. Current log-likelihood: -10127026.945
+52. Current log-likelihood: -10127026.913
+53. Current log-likelihood: -10127026.873
+54. Current log-likelihood: -10127026.846
+55. Current log-likelihood: -10127026.589
+56. Current log-likelihood: -10127026.540
+57. Current log-likelihood: -10127026.506
+58. Current log-likelihood: -10127026.463
+59. Current log-likelihood: -10127026.435
+60. Current log-likelihood: -10127026.399
+61. Current log-likelihood: -10127026.375
+62. Current log-likelihood: -10127026.297
+63. Current log-likelihood: -10127026.238
+64. Current log-likelihood: -10127026.207
+65. Current log-likelihood: -10127026.168
+66. Current log-likelihood: -10127026.142
+67. Current log-likelihood: -10127026.117
+68. Current log-likelihood: -10127026.093
+69. Current log-likelihood: -10127026.070
+70. Current log-likelihood: -10127025.828
+71. Current log-likelihood: -10127025.795
+72. Current log-likelihood: -10127025.765
+73. Current log-likelihood: -10127025.737
+74. Current log-likelihood: -10127025.712
+75. Current log-likelihood: -10127025.688
+76. Current log-likelihood: -10127025.665
+77. Current log-likelihood: -10127025.644
+78. Current log-likelihood: -10127025.625
+79. Current log-likelihood: -10127025.554
+80. Current log-likelihood: -10127025.508
+81. Current log-likelihood: -10127025.483
+82. Current log-likelihood: -10127025.459
+83. Current log-likelihood: -10127025.437
+84. Current log-likelihood: -10127025.416
+85. Current log-likelihood: -10127025.396
+86. Current log-likelihood: -10127025.378
+87. Current log-likelihood: -10127025.362
+88. Current log-likelihood: -10127025.298
+89. Current log-likelihood: -10127025.255
+90. Current log-likelihood: -10127025.233
+91. Current log-likelihood: -10127025.212
+92. Current log-likelihood: -10127025.191
+93. Current log-likelihood: -10127025.173
+94. Current log-likelihood: -10127025.155
+95. Current log-likelihood: -10127025.139
+96. Current log-likelihood: -10127025.124
+97. Current log-likelihood: -10127025.110
+98. Current log-likelihood: -10127025.097
+99. Current log-likelihood: -10127025.034
+Optimal log-likelihood: -10127025.034
+Rate parameters:  A-C: 0.93496  A-G: 3.28454  A-T: 1.07713  C-G: 0.85880  C-T: 3.53059  G-T: 1.00000
+Base frequencies:  A: 0.271  C: 0.232  G: 0.234  T: 0.263
+Proportion of invariable sites: 0.439
+Site proportion and rates:  (0.234,0.727) (0.230,1.005) (0.083,4.458) (0.014,16.866)
+Parameters optimization took 99 rounds (1525.836 sec)
+BEST SCORE FOUND : -10127025.034
+Creating bootstrap support values...
+Split supports printed to NEXUS file Sminthopsis_concat.fasta.splits.nex
+Total tree length: 0.943
+
+Total number of iterations: 114
+CPU time used for tree search: 39570.625 sec (10h:59m:30s)
+Wall-clock time used for tree search: 13547.663 sec (3h:45m:47s)
+Total CPU time used: 59800.649 sec (16h:36m:40s)
+Total wall-clock time used: 18453.883 sec (5h:7m:33s)
+
+Computing bootstrap consensus tree...
+Reading input file Sminthopsis_concat.fasta.splits.nex...
+47 taxa and 101 splits.
+Consensus tree written to Sminthopsis_concat.fasta.contree
+Reading input trees file Sminthopsis_concat.fasta.contree
+Log-likelihood of consensus tree: -10127025.020
+
+Analysis results written to: 
+  IQ-TREE report:                Sminthopsis_concat.fasta.iqtree
+  Maximum-likelihood tree:       Sminthopsis_concat.fasta.treefile
+  Likelihood distances:          Sminthopsis_concat.fasta.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          Sminthopsis_concat.fasta.splits.nex
+  Consensus tree:                Sminthopsis_concat.fasta.contree
+  Screen log file:               Sminthopsis_concat.fasta.log
+
+Date and Time: Mon Nov  2 23:28:00 2026

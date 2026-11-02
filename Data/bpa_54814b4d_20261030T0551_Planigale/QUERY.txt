@@ -1,0 +1,17 @@
+Title                  : Search of all datasets
+Prefix                 : bpa_54814b4d_20261030T0551
+Timestamp              : 2026-10-30T05:51:55.861595+0000
+User Page              : https://data.bioplatforms.com/user/ianbrennan
+Query                  : Planigale
+QueryURL               : https://data.bioplatforms.com/dataset/?ext_search_by=&ext_search_by=&q=Planigale&q=Planigale&organization=bpa-omg&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&sort=score+desc%2C+metadata_modified+desc&ext_bbox=&ext_bbox=&ext_search_by=&q=Planigale&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&ext_bbox=
+Download URL           : https://data.bioplatforms.com/bulk/dataset/file_list?ext_search_by=&ext_search_by=&q=Planigale&q=Planigale&organization=bpa-omg&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&sort=score+desc%2C+metadata_modified+desc&ext_bbox=&ext_bbox=&ext_search_by=&q=Planigale&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&ext_bbox=
+URL Count              : 97
+MD5 Sum Count          : 97
+URL Count Optional     : 0
+MD5 Sum Count Optional : 0
+Organization Count     : 1
+Package Count          : 19
+Resource Count         : 97
+Shared Files           : 0
+Total Space            : 4.90 GiB
+Total Bytes            : 5266016903

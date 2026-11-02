@@ -1,0 +1,211 @@
+IQ-TREE 2.2.2.6 COVID-edition built May 27 2023
+
+Input file name: Planigale_concat.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 40452
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 20 sequences with 2461772 nucleotide sites
+Number of constant sites: 2.153e+06 (= 87.4572% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 2.153e+06 (= 87.4572% of all sites)
+Number of parsimony informative sites: 77866
+Number of distinct site patterns: 189665
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+I+R4
+
+Rate parameter R:
+
+  A-C: 0.9376
+  A-G: 3.1918
+  A-T: 1.1135
+  C-G: 0.8721
+  C-T: 3.4182
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.27
+  pi(C) = 0.2323
+  pi(G) = 0.2345
+  pi(T) = 0.2632
+
+Rate matrix Q:
+
+  A   -0.9567    0.1654    0.5686    0.2226
+  C    0.1923    -1.031    0.1554    0.6833
+  G    0.6546    0.1539    -1.008    0.1999
+  T    0.2284    0.6031    0.1782     -1.01
+
+Model of rate heterogeneity: Invar+FreeRate with 4 categories
+Proportion of invariable sites: 0.5038
+Site proportion and rates:  (0.1798,0.6425) (0.174,0.8616) (0.1326,3.479) (0.009865,27.7)
+
+ Category  Relative_rate  Proportion
+  0         0              0.5038
+  1         0.6425         0.1798
+  2         0.8616         0.174
+  3         3.479          0.1326
+  4         27.7           0.009865
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5847883.4868 (s.e. 4074.4701)
+Unconstrained log-likelihood (without tree): -19978553.1316
+Number of free parameters (#branches + #model parameters): 52
+Akaike information criterion (AIC) score: 11695870.9737
+Corrected Akaike information criterion (AICc) score: 11695870.9759
+Bayesian information criterion (BIC) score: 11696532.2261
+
+Total tree length (sum of branch lengths): 0.2701
+Sum of internal branch lengths: 0.0392 (14.4991% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Planigale_gilesi_AMS_M.35395.001' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++------------Planigale_gilesi_AMS_M.35395.001
+|
+|           +----------Planigale_ingrami_MAGNT_U5539
+|        +--| (100)
+|        |  |  +--Planigale_ingrami_WAM_M47841
+|        |  +--| (100)
+|        |     +--Planigale_ingrami_WAM_M62896
+|     +--| (100)
+|     |  |     +---------Planigale_ingrami_SAMA_M17906_SAMEA7321307
+|     |  |  +--| (100)
+|     |  |  |  +-----------------Planigale_ingrami_SAMA_M24041
+|     |  +--| (100)
+|     |     |     +--------------Planigale_maculata_ABTC07578
+|     |     |  +--| (100)
+|     |     |  |  |        +---Planigale_maculata_AMS_M.35601.001
+|     |     |  |  |     +--| (100)
+|     |     |  |  |     |  +----Planigale_maculata_AMS_M.35892.001
+|     |     |  |  |  +--| (100)
+|     |     |  |  |  |  |  +--Planigale_maculata_MAGNT_U1506
+|     |     |  |  |  |  +--| (100)
+|     |     |  |  |  |     +--Planigale_maculata_MAGNT_U991
+|     |     |  |  +--| (100)
+|     |     |  |     +---Planigale_novaeguineae_PAPL1
+|     |     +--| (100)
+|     |        |   +----Planigale_maculata_WAM_M21847
+|     |        +---| (100)
+|     |            +--Planigale_maculata_WAM_M43137
+|  +--| (94)
+|  |  |        +---Planigale_sp._WAM_M52421
+|  |  |     +--| (100)
+|  |  |     |  +----Planigale_sp1.Pilbara_WAM_M60708
+|  |  +-----| (100)
+|  |        +-------Planigale_sp1.Pilbara_WAM_M51581
++--| (93)
+|  +----------------------------------------------------------Sminthopsis_aitkeni_SAMA_M16158
+|
+|   +---Planigale_tenuirostris_AMS_M.42727
++---| (100)
+    +------------------------Planigale_tenuirostris_SAMA_M19908
+
+Tree in newick format:
+
+(Planigale_gilesi_AMS_M.35395.001:0.0146008193,((((Planigale_ingrami_MAGNT_U5539:0.0124392638,(Planigale_ingrami_WAM_M47841:0.0025600372,Planigale_ingrami_WAM_M62896:0.0023666236)100:0.0034313219)100:0.0031065201,((Planigale_ingrami_SAMA_M17906_SAMEA7321307:0.0112937032,Planigale_ingrami_SAMA_M24041:0.0199628665)100:0.0040388461,((Planigale_maculata_ABTC07578:0.0171762136,(((Planigale_maculata_AMS_M.35601.001:0.0052867408,Planigale_maculata_AMS_M.35892.001:0.0060054974)100:0.0024674759,(Planigale_maculata_MAGNT_U1506:0.0043831130,Planigale_maculata_MAGNT_U991:0.0027518076)100:0.0013443426)100:0.0009434013,Planigale_novaeguineae_PAPL1:0.0044914712)100:0.0004794606)100:0.0014793869,(Planigale_maculata_WAM_M21847:0.0063772714,Planigale_maculata_WAM_M43137:0.0037035692)100:0.0047497974)100:0.0016069629)100:0.0005081653)100:0.0007321741,((Planigale_sp._WAM_M52421:0.0050172216,Planigale_sp1.Pilbara_WAM_M60708:0.0055045720)100:0.0011733091,Planigale_sp1.Pilbara_WAM_M51581:0.0090274682)100:0.0073150820)94:0.0002396975,Sminthopsis_aitkeni_SAMA_M16158:0.0654533434)93:0.0003258735,(Planigale_tenuirostris_AMS_M.42727:0.0046913740,Planigale_tenuirostris_SAMA_M19908:0.0278772772)100:0.0052257564);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5847883.481555906
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++------------Planigale_gilesi_AMS_M.35395.001
+|
+|           +----------Planigale_ingrami_MAGNT_U5539
+|        +--| (100)
+|        |  |  +--Planigale_ingrami_WAM_M47841
+|        |  +--| (100)
+|        |     +--Planigale_ingrami_WAM_M62896
+|     +--| (100)
+|     |  |     +---------Planigale_ingrami_SAMA_M17906_SAMEA7321307
+|     |  |  +--| (100)
+|     |  |  |  +-----------------Planigale_ingrami_SAMA_M24041
+|     |  +--| (100)
+|     |     |     +--------------Planigale_maculata_ABTC07578
+|     |     |  +--| (100)
+|     |     |  |  |        +---Planigale_maculata_AMS_M.35601.001
+|     |     |  |  |     +--| (100)
+|     |     |  |  |     |  +----Planigale_maculata_AMS_M.35892.001
+|     |     |  |  |  +--| (100)
+|     |     |  |  |  |  |  +--Planigale_maculata_MAGNT_U1506
+|     |     |  |  |  |  +--| (100)
+|     |     |  |  |  |     +--Planigale_maculata_MAGNT_U991
+|     |     |  |  +--| (100)
+|     |     |  |     +---Planigale_novaeguineae_PAPL1
+|     |     +--| (100)
+|     |        |   +----Planigale_maculata_WAM_M21847
+|     |        +---| (100)
+|     |            +--Planigale_maculata_WAM_M43137
+|  +--| (94)
+|  |  |        +---Planigale_sp._WAM_M52421
+|  |  |     +--| (100)
+|  |  |     |  +----Planigale_sp1.Pilbara_WAM_M60708
+|  |  +-----| (100)
+|  |        +-------Planigale_sp1.Pilbara_WAM_M51581
++--| (93)
+|  +----------------------------------------------------------Sminthopsis_aitkeni_SAMA_M16158
+|
+|   +---Planigale_tenuirostris_AMS_M.42727
++---| (100)
+    +------------------------Planigale_tenuirostris_SAMA_M19908
+
+
+Consensus tree in newick format: 
+
+(Planigale_gilesi_AMS_M.35395.001:0.0146040609,((((Planigale_ingrami_MAGNT_U5539:0.0124421327,(Planigale_ingrami_WAM_M47841:0.0025606436,Planigale_ingrami_WAM_M62896:0.0023672016)100:0.0034340915)100:0.0031045568,((Planigale_ingrami_SAMA_M17906_SAMEA7321307:0.0112967361,Planigale_ingrami_SAMA_M24041:0.0199675919)100:0.0040391629,((Planigale_maculata_ABTC07578:0.0171803642,(((Planigale_maculata_AMS_M.35601.001:0.0052879692,Planigale_maculata_AMS_M.35892.001:0.0060069074)100:0.0024680596,(Planigale_maculata_MAGNT_U1506:0.0043841286,Planigale_maculata_MAGNT_U991:0.0027525176)100:0.0013445767)100:0.0009436390,Planigale_novaeguineae_PAPL1:0.0044925997)100:0.0004794505)100:0.0014798082,(Planigale_maculata_WAM_M21847:0.0063788160,Planigale_maculata_WAM_M43137:0.0037044740)100:0.0047507977)100:0.0016072766)100:0.0005083595)100:0.0007323896,((Planigale_sp._WAM_M52421:0.0050183166,Planigale_sp1.Pilbara_WAM_M60708:0.0055058872)100:0.0011734838,Planigale_sp1.Pilbara_WAM_M51581:0.0090295518)100:0.0073166598)94:0.0002397624,Sminthopsis_aitkeni_SAMA_M16158:0.0654679699)93:0.0003259716,(Planigale_tenuirostris_AMS_M.42727:0.0046924305,Planigale_tenuirostris_SAMA_M19908:0.0278834377)100:0.0052268024);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t Planigale_concat.fasta.treefile -m "GTR{0.937555,3.19178,1.11352,0.872112,3.41818}+F{0.270002,0.232278,0.234544,0.263176}+I{0.503762}+R4{0.179796,0.642545,0.173996,0.861615,0.132582,3.47912,0.0098652,27.7023}" --length 2461772
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s Planigale_concat.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s Planigale_concat.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov  2 17:58:07 2026
+Total CPU time used: 4529.688671 seconds (1h:15m:29s)
+Total wall-clock time used: 1182.432656 seconds (0h:19m:42s)
+

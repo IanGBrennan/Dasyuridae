@@ -1,0 +1,17 @@
+Title                  : Search of all datasets
+Prefix                 : bpa_1b377f8c_20261030T0549
+Timestamp              : 2026-10-30T05:49:28.364265+0000
+User Page              : https://data.bioplatforms.com/user/ianbrennan
+Query                  : Ningaui
+QueryURL               : https://data.bioplatforms.com/dataset/?ext_search_by=&ext_search_by=&q=Ningaui&q=Ningaui&organization=bpa-omg&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&sort=score+desc%2C+metadata_modified+desc&ext_bbox=&ext_bbox=&ext_search_by=&q=Ningaui&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&ext_bbox=
+Download URL           : https://data.bioplatforms.com/bulk/dataset/file_list?ext_search_by=&ext_search_by=&q=Ningaui&q=Ningaui&organization=bpa-omg&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&sort=score+desc%2C+metadata_modified+desc&ext_bbox=&ext_bbox=&ext_search_by=&q=Ningaui&organization=bpa-omg&sort=score+desc%2C+metadata_modified+desc&ext_bbox=
+URL Count              : 86
+MD5 Sum Count          : 86
+URL Count Optional     : 0
+MD5 Sum Count Optional : 0
+Organization Count     : 1
+Package Count          : 14
+Resource Count         : 86
+Shared Files           : 0
+Total Space            : 2.70 GiB
+Total Bytes            : 2896400246

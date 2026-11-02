@@ -1,0 +1,163 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=47;
+TAXLABELS
+[1] 'Antechinomys_laniger_AMS_M.38544.001_SAMEA7321019'
+[2] 'Antechinomys_laniger_ANWC_M24613_SAMEA7321331'
+[3] 'Antechinomys_laniger_SAMA_M18141_SAMEA7321308'
+[4] 'Ningaui_ridei_MAGNT_U2847_SAMEA7321287'
+[5] 'Ningaui_ridei_WAM_M60991_SAMEA7321363'
+[6] 'Ningaui_timealeyi_WAM_M29242_SAMEA7321328'
+[7] 'Ningaui_timealeyi_WAM_M29416'
+[8] 'Ningaui_timealeyi_WAM_M49522'
+[9] 'Ningaui_yvonneae_SAMA_M24434_SAMEA7321297'
+[10] 'Planigale_gilesi_AMS_M.35395.001'
+[11] 'Pseudantechinus_ningbing_WAM_M21989_SAMEA7321294'
+[12] 'Sminthopsis_aitkeni_SAMA_M16158'
+[13] 'Sminthopsis_aitkeni_SAMA_M21468_SAMEA7321335'
+[14] 'Sminthopsis_archeri_QM_JM15794'
+[15] 'Sminthopsis_butleri_MAGNT_U5607'
+[16] 'Sminthopsis_crassicaudata_AMS_M.34543.001'
+[17] 'Sminthopsis_crassicaudata_AMS_M.35366.001'
+[18] 'Sminthopsis_crassicaudata_NMV_C30863'
+[19] 'Sminthopsis_crassicaudata_WAM_M47055_SAMEA7321330'
+[20] 'Sminthopsis_dolichura_SAMA_M23018_SAMEA7321340'
+[21] 'Sminthopsis_dolichura_SAM_M11323'
+[22] 'Sminthopsis_douglasi_AMS_M.40307'
+[23] 'Sminthopsis_fuliginosus_WAM_M60828'
+[24] 'Sminthopsis_gilberti_WAM_M40544_SAMEA7321333'
+[25] 'Sminthopsis_granulipes_WAM_M20088_SAMEA7321293'
+[26] 'Sminthopsis_griseoventer_ANWC_M29313'
+[27] 'Sminthopsis_griseoventer_SAMA_M22447_SAMEA7321338'
+[28] 'Sminthopsis_leucopus_ABTC01072'
+[29] 'Sminthopsis_leucopus_ABTC01073'
+[30] 'Sminthopsis_leucopus_ABTC07811_SAMEA7321296'
+[31] 'Sminthopsis_leucopus_NMV_C26650'
+[32] 'Sminthopsis_longicaudata_WAM_M24531_SAMEA7321000'
+[33] 'Sminthopsis_macroura_ABTC18278'
+[34] 'Sminthopsis_macroura_AMS_M.33979_SAMEA7321256'
+[35] 'Sminthopsis_macroura_MAGNT_U1318'
+[36] 'Sminthopsis_macroura_MAGNT_U688'
+[37] 'Sminthopsis_macroura_WAM_M28159'
+[38] 'Sminthopsis_murina_SAMA_M16715_SAMEA7321306'
+[39] 'Sminthopsis_ooldea_ABTC140876_SAMEA7320984'
+[40] 'Sminthopsis_psammophila_SAMA_M14230.1'
+[41] 'Sminthopsis_virginiae_ABTC51488'
+[42] 'Sminthopsis_virginiae_AMS_M.37811.001'
+[43] 'Sminthopsis_virginiae_ANWC_M16295'
+[44] 'Sminthopsis_virginiae_MAGNT_U4325_SAMEA7321305'
+[45] 'Sminthopsis_virginiae_QM_JM18722'
+[46] 'Sminthopsis_virginiae_WAM_M52678'
+[47] 'Sminthopsis_youngsoni_SAMA_M20124_SAMEA7321310'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=47 nsplits=101;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	100	 5,
+	100	 4 5,
+	100	 9,
+	100	 4 5 9,
+	100	 6,
+	100	 8,
+	100	 6 8,
+	100	 7,
+	100	 6 7 8,
+	100	 4 5 6 7 8 9,
+	100	 10,
+	100	 11,
+	100	 44,
+	100	 11 44,
+	100	 46,
+	100	 11 44 46,
+	100	 41,
+	100	 45,
+	97	 41 45,
+	100	 42,
+	100	 43,
+	92	 42 43,
+	96	 41 42 43 45,
+	96	 11 41 42 43 44 45 46,
+	100	 33,
+	100	 36,
+	100	 33 36,
+	100	 35,
+	100	 33 35 36,
+	100	 34,
+	100	 37,
+	100	 34 37,
+	65	 33 34 35 36 37,
+	61	 11 33 34 35 36 37 41 42 43 44 45 46,
+	100	 22,
+	100	 11 22 33 34 35 36 37 41 42 43 44 45 46,
+	100	 16,
+	100	 17,
+	100	 16 17,
+	100	 18,
+	100	 16 17 18,
+	100	 19,
+	100	 16 17 18 19,
+	100	 11 16 17 18 19 22 33 34 35 36 37 41 42 43 44 45 46,
+	100	 10 11 16 17 18 19 22 33 34 35 36 37 41 42 43 44 45 46,
+	100	 1 2 3 12 13 14 15 20 21 23 24 25 26 27 28 29 30 31 32 38 39 40 47,
+	100	 12,
+	100	 23,
+	100	 12 23,
+	100	 13,
+	100	 27,
+	100	 13 27,
+	100	 24,
+	100	 13 24 27,
+	93	 12 13 23 24 27,
+	100	 26,
+	100	 12 13 23 24 26 27,
+	100	 14,
+	100	 15,
+	100	 20,
+	100	 21,
+	100	 20 21,
+	100	 38,
+	100	 20 21 38,
+	100	 28,
+	100	 29,
+	100	 28 29,
+	100	 31,
+	100	 28 29 31,
+	100	 30,
+	100	 28 29 30 31,
+	100	 20 21 28 29 30 31 38,
+	99	 15 20 21 28 29 30 31 38,
+	100	 14 15 20 21 28 29 30 31 38,
+	100	 39,
+	100	 14 15 20 21 28 29 30 31 38 39,
+	100	 12 13 14 15 20 21 23 24 26 27 28 29 30 31 38 39,
+	100	 40,
+	100	 47,
+	100	 40 47,
+	100	 12 13 14 15 20 21 23 24 26 27 28 29 30 31 38 39 40 47,
+	100	 25,
+	100	 12 13 14 15 20 21 23 24 25 26 27 28 29 30 31 38 39 40 47,
+	100	 1 2 3 32,
+	100	 32,
+	100	 1 2 3,
+	100	 1 2,
+	100	 1,
+	4	 41 43 45,
+	35	 22 33 35 36,
+	35	 22 33 34 35 36 37,
+	3	 43 45,
+	7	 12 23 26,
+	1	 14 20 21 28 29 30 31 38,
+	4	 22 42,
+	4	 22 42 43,
+	4	 22 41 42 43 45,
+	4	 11 22 41 42 43 44 45 46,
+;
+END; [Splits]
+

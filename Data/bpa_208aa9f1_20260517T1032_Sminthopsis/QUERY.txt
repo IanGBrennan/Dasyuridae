@@ -1,0 +1,17 @@
+Title                  : Search of all datasets
+Prefix                 : bpa_208aa9f1_20260517T1032
+Timestamp              : 2026-05-17T10:32:28.052716+0000
+User Page              : https://data.bioplatforms.com/user/ianbrennan
+Query                  : Sminthopsis
+QueryURL               : https://data.bioplatforms.com/dataset/?ext_search_by=&ext_search_by=&q=Sminthopsis&q=Sminthopsis&organization=bpa-omg&organization=bpa-omg&sequence_data_type=illumina-exoncapture&sequence_data_type=illumina-exoncapture&sort=score+desc%2C+metadata_modified+desc&sort=score+desc%2C+metadata_modified+desc&ext_bbox=&ext_bbox=&ext_search_by=&q=Sminthopsis&organization=bpa-omg&sequence_data_type=illumina-exoncapture&sort=score+desc%2C+metadata_modified+desc&ext_bbox=
+Download URL           : https://data.bioplatforms.com/bulk/dataset/file_list?ext_search_by=&ext_search_by=&q=Sminthopsis&q=Sminthopsis&organization=bpa-omg&organization=bpa-omg&sequence_data_type=illumina-exoncapture&sequence_data_type=illumina-exoncapture&sort=score+desc%2C+metadata_modified+desc&sort=score+desc%2C+metadata_modified+desc&ext_bbox=&ext_bbox=&ext_search_by=&q=Sminthopsis&organization=bpa-omg&sequence_data_type=illumina-exoncapture&sort=score+desc%2C+metadata_modified+desc&ext_bbox=
+URL Count              : 281
+MD5 Sum Count          : 281
+URL Count Optional     : 0
+MD5 Sum Count Optional : 0
+Organization Count     : 1
+Package Count          : 49
+Resource Count         : 281
+Shared Files           : 0
+Total Space            : 21.07 GiB
+Total Bytes            : 22622078582

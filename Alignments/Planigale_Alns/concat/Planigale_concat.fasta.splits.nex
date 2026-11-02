@@ -1,0 +1,74 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=20;
+TAXLABELS
+[1] 'Planigale_gilesi_AMS_M.35395.001'
+[2] 'Planigale_ingrami_MAGNT_U5539'
+[3] 'Planigale_ingrami_SAMA_M17906_SAMEA7321307'
+[4] 'Planigale_ingrami_SAMA_M24041'
+[5] 'Planigale_ingrami_WAM_M47841'
+[6] 'Planigale_ingrami_WAM_M62896'
+[7] 'Planigale_maculata_ABTC07578'
+[8] 'Planigale_maculata_AMS_M.35601.001'
+[9] 'Planigale_maculata_AMS_M.35892.001'
+[10] 'Planigale_maculata_MAGNT_U1506'
+[11] 'Planigale_maculata_MAGNT_U991'
+[12] 'Planigale_maculata_WAM_M21847'
+[13] 'Planigale_maculata_WAM_M43137'
+[14] 'Planigale_novaeguineae_PAPL1'
+[15] 'Planigale_sp._WAM_M52421'
+[16] 'Planigale_sp1.Pilbara_WAM_M51581'
+[17] 'Planigale_sp1.Pilbara_WAM_M60708'
+[18] 'Planigale_tenuirostris_AMS_M.42727'
+[19] 'Planigale_tenuirostris_SAMA_M19908'
+[20] 'Sminthopsis_aitkeni_SAMA_M16158'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=20 nsplits=39;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 5,
+	100	 6,
+	100	 5 6,
+	100	 2 5 6,
+	100	 3,
+	100	 4,
+	100	 3 4,
+	100	 7,
+	100	 8,
+	100	 9,
+	100	 8 9,
+	100	 10,
+	100	 11,
+	100	 10 11,
+	100	 8 9 10 11,
+	100	 14,
+	100	 8 9 10 11 14,
+	100	 7 8 9 10 11 14,
+	100	 12,
+	100	 13,
+	100	 12 13,
+	100	 7 8 9 10 11 12 13 14,
+	100	 1 2 5 6 15 16 17 18 19 20,
+	100	 1 15 16 17 18 19 20,
+	100	 15,
+	100	 17,
+	100	 15 17,
+	100	 16,
+	100	 15 16 17,
+	94	 1 18 19 20,
+	100	 20,
+	93	 1 18 19,
+	100	 18,
+	100	 19,
+	100	 18 19,
+	100	 1,
+	7	 18 19 20,
+	6	 15 16 17 18 19 20,
+;
+END; [Splits]
+
